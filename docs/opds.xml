@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:daily-newspaper</id>
   <title>My Daily Newspaper</title>
-  <updated>2027-01-01T06:00:00Z</updated>
+  <updated>2027-01-02T06:00:00Z</updated>
   <entry>
-    <title>Daily Digest (Jan 01, 2027)</title>
-    <id>urn:daily-digest:2027-01-01</id>
-    <updated>2027-01-01T06:00:00Z</updated>
+    <title>Daily Digest (Jan 02, 2027)</title>
+    <id>urn:daily-digest:2027-01-02</id>
+    <updated>2027-01-02T06:00:00Z</updated>
     <author><name>Daily News Bot</name></author>
     <link rel="http://opds-spec.org/acquisition" href="https://residentevil789.github.io/daily-news/Daily-Digest.epub" type="application/epub+zip"/>
   </entry>
